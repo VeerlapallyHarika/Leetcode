@@ -364,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0176-second-highest-salary) |
 | [0584-find-customer-referee](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0595-big-countries) |
+| [0620-not-boring-movies](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0620-not-boring-movies) |
 | [1148-article-views-i](https://github.com/VeerlapallyHarika/Leetcode/tree/master/1148-article-views-i) |
 | [1527-patients-with-a-condition](https://github.com/VeerlapallyHarika/Leetcode/tree/master/1527-patients-with-a-condition) |
 | [1667-fix-names-in-a-table](https://github.com/VeerlapallyHarika/Leetcode/tree/master/1667-fix-names-in-a-table) |
