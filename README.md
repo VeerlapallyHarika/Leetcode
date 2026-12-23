@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0693-binary-number-with-alternating-bits](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0072-edit-distance) |
 | [0151-reverse-words-in-a-string](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0205-isomorphic-strings) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0048-rotate-image) |
+| [0067-add-binary](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0268-missing-number) |
 | [0445-add-two-numbers-ii](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0445-add-two-numbers-ii) |
@@ -275,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0735-asteroid-collision) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/VeerlapallyHarika/Leetcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/VeerlapallyHarika/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
