@@ -405,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0227-basic-calculator-ii) |
+| [0232-implement-queue-using-stacks](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0445-add-two-numbers-ii) |
@@ -479,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [1357-apply-discount-every-n-orders](https://github.com/VeerlapallyHarika/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Linked List
 |  |
@@ -558,4 +560,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
