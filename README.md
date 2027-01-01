@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0050-powx-n) |
 | [0067-add-binary](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0189-rotate-array) |
 | [0224-basic-calculator](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0224-basic-calculator) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0118-pascals-triangle) |
@@ -333,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/VeerlapallyHarika/Leetcode/tree/master/0509-fibonacci-number) |
 ## String Matching
 |  |
